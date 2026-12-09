@@ -1,20 +1,20 @@
 {
-  "name": "subradar",
-  "package": "subradar",
-  "version": "1.0.0",
-  "title": "مكتبة subradar — مكتبة subradar للغة APL للغة APL",
-  "description": "مكتبة subradar للغة APL. كلمات عربية للغة APL تلف حزمة subradar.",
-  "entry": "subradar_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "subradar"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "subradar"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-subradar"
+ "name": "subradar",
+ "package": "subradar",
+ "version": "1.0.0",
+ "title": "مكتبة subradar للغة APL",
+ "description": "مكتبة subradar للغة APL. كلمات عربية للغة APL تلف حزمة subradar.",
+ "entry": "subradar_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "subradar"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "subradar"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-subradar"
 }
