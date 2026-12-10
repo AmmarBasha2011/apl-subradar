@@ -3,7 +3,7 @@
  "package": "subradar",
  "version": "1.0.0",
  "title": "مكتبة subradar للغة APL",
- "description": "مكتبة subradar للغة APL. كلمات عربية للغة APL تلف حزمة subradar.",
+ "description": "فيزياء الرادار الجوفي بأسماء عربية: الخشونة والانعكاس.",
  "entry": "subradar_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
